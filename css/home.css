@@ -50,37 +50,21 @@
     pointer-events: none;
 }
 
-.hero-content {
-    position: absolute;
-    top: 50%;
-    left: 8%;
-    transform: translateY(-50%);
-    color: #fff;
-    max-width: 560px;
-    z-index: 2;
-    animation: fadeUp 1.2s ease;
-}
-
-.hero-content h1 {
-    font-size: 48px;
-    line-height: 1.2;
-    margin-bottom: 20px;
-}
-
-.hero-content p {
-    font-size: 18px;
-    margin-bottom: 30px;
-    opacity: 0.95;
-}
-
-.hero-btn {
-    background: var(--primary);
-    color: #fff;
-    padding: 14px 34px;
-    border-radius: 8px;
-    font-weight: 600;
+.service-btn {
+    margin-top: 300px;
     display: inline-block;
-    transition: all .3s ease;
+    background: #004aad;
+    color: #fff;
+    padding: 14px 32px;
+    border-radius: 10px;
+    font-weight: 600;
+    box-shadow: 0 8px 20px rgba(0, 74, 173, 0.3);
+    transition: all 0.3s ease;
+}
+
+.service-btn:hover {
+    background: #0072ce;
+    transform: translateY(-2px);
 }
 
 /* ======== SLIDER ARROWS ========= */
@@ -301,8 +285,14 @@
 }
 
 .hero-content {
-    left: 5%;
-    max-width: 90%;
+    position: absolute;
+    top: 50%;
+    left: 8%;
+    transform: translateY(-50%);
+    z-index: 2;
+
+    color: #fff;
+    max-width: 560px;
 }
 
 .hero-content h1 {
@@ -442,7 +432,6 @@
         display: flex;
         gap: 18px;
         overflow-x: auto;
-        /* ✅ ให้เลื่อน */
         padding: 0 20px;
         scroll-snap-type: x mandatory;
         -webkit-overflow-scrolling: touch;
@@ -456,6 +445,10 @@
     .category-card {
         min-width: 260px;
         flex: 0 0 auto;
+    }
+
+    .category-card h3 {
+        font-size: 20px;
     }
 
     /* ABOUT */
@@ -488,7 +481,7 @@
 
     .why-us h3 {
         font-size: 20px;
-        font-weight: 500;
+        font-weight: 600;
     }
 
     /* CERT */
