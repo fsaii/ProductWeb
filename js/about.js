@@ -15,3 +15,14 @@ overlay.addEventListener("click", () => {
     hamburger.classList.remove("active");
     overlay.classList.remove("show");
 });
+
+const timeline = document.querySelector(".timeline-grid");
+if (timeline) {
+    timeline.addEventListener("wheel", (e) => {
+        e.preventDefault();
+        timeline.scrollBy({
+            left: e.deltaY,
+            behavior: "smooth"
+        });
+    });
+}
